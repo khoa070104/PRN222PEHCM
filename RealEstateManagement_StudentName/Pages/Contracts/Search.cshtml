@@ -1,0 +1,82 @@
+﻿@page
+@model RealEstateManagement_StudentName.Pages.Contracts.SearchModel
+@{
+    ViewData["Title"] = "Tìm kiếm hợp đồng";
+}
+
+<h2>Tìm kiếm hợp đồng</h2>
+
+<form method="post" asp-page-handler="Search">
+    <div class="row mb-3">
+        <div class="col-md-4">
+            <label asp-for="Condition.ContractTitle">Tiêu đề hợp đồng</label>
+            <input asp-for="Condition.ContractTitle" class="form-control" placeholder="Nhập tiêu đề..." />
+        </div>
+        <div class="col-md-4">
+            <label asp-for="Condition.PropertyType">Loại bất động sản</label>
+            <select asp-for="Condition.PropertyType" class="form-control" asp-items="Model.PropertyTypeOptions">
+                <option value="">-- Tất cả --</option>
+            </select>
+        </div>
+        <div class="col-md-4">
+            <label asp-for="Condition.SigningDate">Ngày ký</label>
+            <input asp-for="Condition.SigningDate" type="date" class="form-control" />
+        </div>
+    </div>
+    <div class="mb-3">
+        <div class="form-check">
+            <input asp-for="Condition.UseOr" class="form-check-input" />
+            <label asp-for="Condition.UseOr" class="form-check-label">Tìm theo OR (thỏa 1 trong các điều kiện)</label>
+        </div>
+    </div>
+    <button type="submit" class="btn btn-primary">Tìm kiếm</button>
+    <a asp-page="./Index" class="btn btn-secondary">Quay lại</a>
+</form>
+
+@if (Model.SearchResults != null)
+{
+    <h3 class="mt-4">Kết quả tìm kiếm</h3>
+
+    @foreach (var group in Model.SearchResults)
+    {
+        <div class="card mb-3">
+            <div class="card-header bg-light">
+                <strong>Nhóm: @group.Key</strong>
+            </div>
+            <div class="card-body">
+                <table class="table table-sm">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Tiêu đề</th>
+                            <th>Loại BĐS</th>
+                            <th>Ngày ký</th>
+                            <th>Ngày hết hạn</th>
+                            <th>Môi giới</th>
+                            <th>Giá trị</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in group)
+                        {
+                            <tr>
+                                <td>@item.ContractId</td>
+                                <td>@item.ContractTitle</td>
+                                <td>@item.PropertyType</td>
+                                <td>@item.SigningDate.ToString("yyyy-MM-dd")</td>
+                                <td>@item.ExpirationDate.ToString("yyyy-MM-dd")</td>
+                                <td>@item.BrokerFullName</td>
+                                <td>@item.Value.ToString("N2")</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    }
+
+    @if (!Model.SearchResults.Any())
+    {
+        <p class="text-muted">Không tìm thấy kết quả nào.</p>
+    }
+}

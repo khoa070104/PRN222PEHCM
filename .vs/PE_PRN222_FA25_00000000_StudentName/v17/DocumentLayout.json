@@ -1,0 +1,517 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\realestatemanagement_studentname\\pages\\contracts\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|solutionrelative:realestatemanagement_studentname\\pages\\contracts\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\realestatemanagement_studentname\\pages\\contracts\\search.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|solutionrelative:realestatemanagement_studentname\\pages\\contracts\\search.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\realestatemanagement_studentname\\pages\\contracts\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|solutionrelative:realestatemanagement_studentname\\pages\\contracts\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\realestatemanagement_studentname\\pages\\contracts\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|solutionrelative:realestatemanagement_studentname\\pages\\contracts\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\realestatemanagement_studentname\\pages\\contracts\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|solutionrelative:realestatemanagement_studentname\\pages\\contracts\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\realestatemanagement_studentname\\pages\\contracts\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|solutionrelative:realestatemanagement_studentname\\pages\\contracts\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\realestatemanagement_studentname\\hubs\\contracthub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|solutionrelative:realestatemanagement_studentname\\hubs\\contracthub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\realestatemanagement_studentname\\pages\\contracts\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|solutionrelative:realestatemanagement_studentname\\pages\\contracts\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\realestatemanagement_studentname\\pages\\contracts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|solutionrelative:realestatemanagement_studentname\\pages\\contracts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\realestatemanagement_studentname\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|solutionrelative:realestatemanagement_studentname\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\realestatemanagement_studentname\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|solutionrelative:realestatemanagement_studentname\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{839E0567-74E3-46C0-B8FB-6A2948DC12E5}|BusinessLogic\\BusinessLogic.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\businesslogic\\constants\\roleconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{839E0567-74E3-46C0-B8FB-6A2948DC12E5}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\constants\\roleconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\realestatemanagement_studentname\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|solutionrelative:realestatemanagement_studentname\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{839E0567-74E3-46C0-B8FB-6A2948DC12E5}|BusinessLogic\\BusinessLogic.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\businesslogic\\contracts\\services\\contractservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{839E0567-74E3-46C0-B8FB-6A2948DC12E5}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\contracts\\services\\contractservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{839E0567-74E3-46C0-B8FB-6A2948DC12E5}|BusinessLogic\\BusinessLogic.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\businesslogic\\contracts\\services\\icontractservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{839E0567-74E3-46C0-B8FB-6A2948DC12E5}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\contracts\\services\\icontractservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\realestatemanagement_studentname\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|solutionrelative:realestatemanagement_studentname\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\realestatemanagement_studentname\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|solutionrelative:realestatemanagement_studentname\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\realestatemanagement_studentname\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|solutionrelative:realestatemanagement_studentname\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{839E0567-74E3-46C0-B8FB-6A2948DC12E5}|BusinessLogic\\BusinessLogic.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\businesslogic\\contracts\\dto\\contractsearchcondition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{839E0567-74E3-46C0-B8FB-6A2948DC12E5}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\contracts\\dto\\contractsearchcondition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{839E0567-74E3-46C0-B8FB-6A2948DC12E5}|BusinessLogic\\BusinessLogic.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\businesslogic\\contracts\\dto\\contractdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{839E0567-74E3-46C0-B8FB-6A2948DC12E5}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\contracts\\dto\\contractdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{839E0567-74E3-46C0-B8FB-6A2948DC12E5}|BusinessLogic\\BusinessLogic.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\businesslogic\\constants\\messageconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{839E0567-74E3-46C0-B8FB-6A2948DC12E5}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\constants\\messageconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F71D8487-A859-4865-96D3-75F08FB302BC}|DataAccess\\DataAccess.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\dataaccess\\fa25realestatedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F71D8487-A859-4865-96D3-75F08FB302BC}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\fa25realestatedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{839E0567-74E3-46C0-B8FB-6A2948DC12E5}|BusinessLogic\\BusinessLogic.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\businesslogic\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{839E0567-74E3-46C0-B8FB-6A2948DC12E5}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{839E0567-74E3-46C0-B8FB-6A2948DC12E5}|BusinessLogic\\BusinessLogic.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\businesslogic\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{839E0567-74E3-46C0-B8FB-6A2948DC12E5}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F71D8487-A859-4865-96D3-75F08FB302BC}|DataAccess\\DataAccess.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\dataaccess\\models\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F71D8487-A859-4865-96D3-75F08FB302BC}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\models\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F71D8487-A859-4865-96D3-75F08FB302BC}|DataAccess\\DataAccess.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\dataaccess\\models\\broker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F71D8487-A859-4865-96D3-75F08FB302BC}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\models\\broker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F71D8487-A859-4865-96D3-75F08FB302BC}|DataAccess\\DataAccess.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\dataaccess\\models\\systemuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F71D8487-A859-4865-96D3-75F08FB302BC}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\models\\systemuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\realestatemanagement_studentname\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{26631520-6220-4414-949D-569ED0DB699B}|RealEstateManagement_StudentName\\RealEstateManagement_StudentName.csproj|solutionrelative:realestatemanagement_studentname\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F71D8487-A859-4865-96D3-75F08FB302BC}|DataAccess\\DataAccess.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\dataaccess\\dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F71D8487-A859-4865-96D3-75F08FB302BC}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F71D8487-A859-4865-96D3-75F08FB302BC}|DataAccess\\DataAccess.csproj|e:\\desktop\\pe_prn232\\be\\pe_prn222_fa25_00000000_studentname\\dataaccess\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F71D8487-A859-4865-96D3-75F08FB302BC}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Search.cshtml.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Contracts\\Search.cshtml.cs",
+              "RelativeDocumentMoniker": "RealEstateManagement_StudentName\\Pages\\Contracts\\Search.cshtml.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Contracts\\Search.cshtml.cs",
+              "RelativeToolTip": "RealEstateManagement_StudentName\\Pages\\Contracts\\Search.cshtml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAmwBgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T14:34:06.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Contracts\\Search.cshtml",
+              "RelativeDocumentMoniker": "RealEstateManagement_StudentName\\Pages\\Contracts\\Search.cshtml",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Contracts\\Search.cshtml",
+              "RelativeToolTip": "RealEstateManagement_StudentName\\Pages\\Contracts\\Search.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAEkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-28T14:33:55.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Contracts\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "RealEstateManagement_StudentName\\Pages\\Contracts\\Create.cshtml.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Contracts\\Create.cshtml.cs",
+              "RelativeToolTip": "RealEstateManagement_StudentName\\Pages\\Contracts\\Create.cshtml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAD4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T14:31:54.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Contracts\\Create.cshtml",
+              "RelativeDocumentMoniker": "RealEstateManagement_StudentName\\Pages\\Contracts\\Create.cshtml",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Contracts\\Create.cshtml",
+              "RelativeToolTip": "RealEstateManagement_StudentName\\Pages\\Contracts\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-28T14:31:49.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Contracts\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "RealEstateManagement_StudentName\\Pages\\Contracts\\Delete.cshtml.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Contracts\\Delete.cshtml.cs",
+              "RelativeToolTip": "RealEstateManagement_StudentName\\Pages\\Contracts\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T14:31:23.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Contracts\\Delete.cshtml",
+              "RelativeDocumentMoniker": "RealEstateManagement_StudentName\\Pages\\Contracts\\Delete.cshtml",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Contracts\\Delete.cshtml",
+              "RelativeToolTip": "RealEstateManagement_StudentName\\Pages\\Contracts\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-28T14:31:13.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Contracts\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "RealEstateManagement_StudentName\\Pages\\Contracts\\Index.cshtml.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Contracts\\Index.cshtml.cs",
+              "RelativeToolTip": "RealEstateManagement_StudentName\\Pages\\Contracts\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T13:52:50.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Contracts\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealEstateManagement_StudentName\\Pages\\Contracts\\Index.cshtml",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Contracts\\Index.cshtml",
+              "RelativeToolTip": "RealEstateManagement_StudentName\\Pages\\Contracts\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACcAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-28T13:52:14.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "RealEstateManagement_StudentName\\Pages\\Account\\Logout.cshtml.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeToolTip": "RealEstateManagement_StudentName\\Pages\\Account\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T13:48:34.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "RealEstateManagement_StudentName\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "RealEstateManagement_StudentName\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-28T13:48:27.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "RealEstateManagement_StudentName\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "RealEstateManagement_StudentName\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowD0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T12:54:55.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "RealEstateManagement_StudentName\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "RealEstateManagement_StudentName\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-28T12:54:13.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ContractHub.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Hubs\\ContractHub.cs",
+              "RelativeDocumentMoniker": "RealEstateManagement_StudentName\\Hubs\\ContractHub.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Hubs\\ContractHub.cs",
+              "RelativeToolTip": "RealEstateManagement_StudentName\\Hubs\\ContractHub.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T12:51:43.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "libman.json",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\libman.json",
+              "RelativeDocumentMoniker": "RealEstateManagement_StudentName\\libman.json",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\libman.json",
+              "RelativeToolTip": "RealEstateManagement_StudentName\\libman.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-28T12:50:34.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IContractService.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\BusinessLogic\\Contracts\\Services\\IContractService.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Contracts\\Services\\IContractService.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\BusinessLogic\\Contracts\\Services\\IContractService.cs",
+              "RelativeToolTip": "BusinessLogic\\Contracts\\Services\\IContractService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwAsAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:40:04.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\BusinessLogic\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Services\\IAuthService.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\BusinessLogic\\Services\\IAuthService.cs",
+              "RelativeToolTip": "BusinessLogic\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:29:29.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ContractSearchCondition.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\BusinessLogic\\Contracts\\Dto\\ContractSearchCondition.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Contracts\\Dto\\ContractSearchCondition.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\BusinessLogic\\Contracts\\Dto\\ContractSearchCondition.cs",
+              "RelativeToolTip": "BusinessLogic\\Contracts\\Dto\\ContractSearchCondition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:27:21.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ContractDto.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\BusinessLogic\\Contracts\\Dto\\ContractDto.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Contracts\\Dto\\ContractDto.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\BusinessLogic\\Contracts\\Dto\\ContractDto.cs",
+              "RelativeToolTip": "BusinessLogic\\Contracts\\Dto\\ContractDto.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:23:58.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Contract.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\DataAccess\\Models\\Contract.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Models\\Contract.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\DataAccess\\Models\\Contract.cs",
+              "RelativeToolTip": "DataAccess\\Models\\Contract.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:22:38.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SystemUser.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\DataAccess\\Models\\SystemUser.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Models\\SystemUser.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\DataAccess\\Models\\SystemUser.cs",
+              "RelativeToolTip": "DataAccess\\Models\\SystemUser.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:22:37.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Broker.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\DataAccess\\Models\\Broker.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Models\\Broker.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\DataAccess\\Models\\Broker.cs",
+              "RelativeToolTip": "DataAccess\\Models\\Broker.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:22:36.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MessageConstants.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\BusinessLogic\\Constants\\MessageConstants.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Constants\\MessageConstants.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\BusinessLogic\\Constants\\MessageConstants.cs",
+              "RelativeToolTip": "BusinessLogic\\Constants\\MessageConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:20:41.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RoleConstants.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\BusinessLogic\\Constants\\RoleConstants.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Constants\\RoleConstants.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\BusinessLogic\\Constants\\RoleConstants.cs",
+              "RelativeToolTip": "BusinessLogic\\Constants\\RoleConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:19:49.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\BusinessLogic\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Services\\AuthService.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\BusinessLogic\\Services\\AuthService.cs",
+              "RelativeToolTip": "BusinessLogic\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAIBJwAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:16:49.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ContractService.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\BusinessLogic\\Contracts\\Services\\ContractService.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Contracts\\Services\\ContractService.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\BusinessLogic\\Contracts\\Services\\ContractService.cs",
+              "RelativeToolTip": "BusinessLogic\\Contracts\\Services\\ContractService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwBkAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:16:41.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Program.cs",
+              "RelativeDocumentMoniker": "RealEstateManagement_StudentName\\Program.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\Program.cs",
+              "RelativeToolTip": "RealEstateManagement_StudentName\\Program.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAQwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:04:58.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Fa25realEstateDbContext.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\DataAccess\\Fa25realEstateDbContext.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Fa25realEstateDbContext.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\DataAccess\\Fa25realEstateDbContext.cs",
+              "RelativeToolTip": "DataAccess\\Fa25realEstateDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAADgvxIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:03:29.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DataAccess.csproj",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\DataAccess\\DataAccess.csproj",
+              "RelativeDocumentMoniker": "DataAccess\\DataAccess.csproj",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\DataAccess\\DataAccess.csproj",
+              "RelativeToolTip": "DataAccess\\DataAccess.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-26T13:48:38.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\DataAccess\\Class1.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Class1.cs",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\DataAccess\\Class1.cs",
+              "RelativeToolTip": "DataAccess\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T13:48:21.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\appsettings.json",
+              "RelativeDocumentMoniker": "RealEstateManagement_StudentName\\appsettings.json",
+              "ToolTip": "E:\\Desktop\\PE_PRN232\\BE\\PE_PRN222_FA25_00000000_StudentName\\RealEstateManagement_StudentName\\appsettings.json",
+              "RelativeToolTip": "RealEstateManagement_StudentName\\appsettings.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAABRwAkAAACVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-26T13:46:41.999Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+﻿@page
+@model RealEstateManagement_StudentName.Pages.Contracts.IndexModel
+@{
+    ViewData["Title"] = "Danh sách hợp đồng";
+}
+
+<h2>Danh sách hợp đồng</h2>
+<a href="/Account/Logout">Logout</a>
+<table class="table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Tiêu đề</th>
+            <th>Loại BĐS</th>
+            <th>Ngày ký</th>
+            <th>Ngày hết hạn</th>
+            <th>Môi giới</th>
+            <th>Giá trị</th>
+            @if (Model.IsManager)
+            {
+                <th>Thao tác</th>
+            }
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.Contracts)
+        {
+            <tr id="row-@item.ContractId">
+                <td>@item.ContractId</td>
+                <td>@item.ContractTitle</td>
+                <td>@item.PropertyType</td>
+                <td>@item.SigningDate.ToString("yyyy-MM-dd")</td>
+                <td>@item.ExpirationDate.ToString("yyyy-MM-dd")</td>
+                <td>@item.BrokerFullName</td>
+                <td>@item.Value.ToString("N2")</td>
+                @if (Model.IsManager)
+                {
+                    <td>
+                        <a asp-page="./Edit" asp-route-id="@item.ContractId">Sửa</a> |
+                        <a asp-page="./Delete" asp-route-id="@item.ContractId">Xóa</a>
+                    </td>
+                }
+            </tr>
+        }
+    </tbody>
+</table>
+
+@{
+    var prevDisabled = Model.CurrentPage <= 1 ? "disabled" : "";
+    var nextDisabled = Model.CurrentPage >= Model.TotalPages ? "disabled" : "";
+}
+<nav>  5/11
+    <a asp-page="./Index" asp-route-pageIndex="@(Model.CurrentPage - 1)" class="btn btn-default @prevDisabled">Trước</a>
+    Trang @Model.CurrentPage / @Model.TotalPages
+    <a asp-page="./Index" asp-route-pageIndex="@(Model.CurrentPage + 1)" class="btn btn-default @nextDisabled">Sau</a>
+</nav>
+
+@if (Model.IsManager)
+{
+    <p><a asp-page="./Create">Thêm hợp đồng mới</a></p>
+    <p><a asp-page="./Search">Tìm kiếm</a></p>
+}
+
+@section Scripts {
+    <script src="~/lib/microsoft/signalr/dist/browser/signalr.js"></script>
+    <script>
+        const connection = new signalR.HubConnectionBuilder().withUrl("/hubs/contract").build();
+        connection.on("ContractDeleted", function () {
+            location.reload();
+        });
+        connection.start();
+    </script>
+}

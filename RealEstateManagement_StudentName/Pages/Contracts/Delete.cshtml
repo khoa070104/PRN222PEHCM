@@ -1,0 +1,13 @@
+﻿@page
+@model RealEstateManagement_StudentName.Pages.Contracts.DeleteModel
+@{
+    ViewData["Title"] = "Xóa hợp đồng";
+}
+
+<h2>Xác nhận xóa</h2>
+<p>Bạn có chắc muốn xóa hợp đồng "@Model.Contract?.ContractTitle"?</p>
+<form method="post">
+    <input type="hidden" asp-for="Contract!.ContractId" />
+    <button type="submit" class="btn btn-danger">Xóa</button>
+    <a asp-page="./Index" class="btn btn-secondary">Hủy</a>
+</form>

@@ -1,0 +1,46 @@
+﻿@page
+@model RealEstateManagement_StudentName.Pages.Contracts.CreateModel
+@{
+    ViewData["Title"] = "Thêm hợp đồng";
+}
+
+<h2>Thêm hợp đồng mới</h2>
+<form method="post">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <div class="form-group mb-2">
+        <label asp-for="Contract.ContractTitle"></label>
+        <input asp-for="Contract.ContractTitle" class="form-control" />
+        <span asp-validation-for="Contract.ContractTitle" class="text-danger"></span>
+    </div>
+    <div class="form-group mb-2">
+        <label asp-for="Contract.PropertyType"></label>
+        <select asp-for="Contract.PropertyType" class="form-control" asp-items="Model.PropertyTypes"></select>
+        <span asp-validation-for="Contract.PropertyType" class="text-danger"></span>
+    </div>
+    <div class="form-group mb-2">
+        <label asp-for="Contract.SigningDate"></label>
+        <input asp-for="Contract.SigningDate" type="date" class="form-control" />
+        <span asp-validation-for="Contract.SigningDate" class="text-danger"></span>
+    </div>
+    <div class="form-group mb-2">
+        <label asp-for="Contract.ExpirationDate"></label>
+        <input asp-for="Contract.ExpirationDate" type="date" class="form-control" />
+        <span asp-validation-for="Contract.ExpirationDate" class="text-danger"></span>
+    </div>
+    <div class="form-group mb-2">
+        <label asp-for="Contract.BrokerId"></label>
+        <select asp-for="Contract.BrokerId" class="form-control" asp-items="Model.Brokers"></select>
+        <span asp-validation-for="Contract.BrokerId" class="text-danger"></span>
+    </div>
+    <div class="form-group mb-2">
+        <label asp-for="Contract.Value"></label>
+        <input asp-for="Contract.Value" type="number" step="0.01" class="form-control" />
+        <span asp-validation-for="Contract.Value" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Lưu</button>
+    <a asp-page="./Index" class="btn btn-secondary">Hủy</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
